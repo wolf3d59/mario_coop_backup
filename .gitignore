@@ -1,0 +1,16 @@
+# never commit game images, BIOS files, emulator states or generated output
+*.fds
+*.nes
+*.rom
+*.bin
+!dist/loader.bin
+*.mst
+*.state
+*.zip
+*.7z
+build/
+out/
+__pycache__/
+
+# optional local clone of threecreepio/smb1j-ace-tc (see README); not part of this repo
+third_party/
